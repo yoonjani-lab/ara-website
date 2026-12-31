@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Request a demo | ARA</title>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600&display=swap">
+<style>
+/* Layout from the ARA Framer page; black and type to match index.html */
+:root{color-scheme:dark;--navy:#000;--card:#000;--field:#0d0d0d;--line:#ffffff33;--muted:#a3a3a3;--link:#dedede}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;min-height:100svh;display:flex;flex-direction:column;background:var(--navy);color:#fff;font:400 14px/1.3 "Helvetica Neue","Inter Tight",Arial,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:inherit;text-decoration:none}p,h1,h2{margin:0}
+header a:hover,footer a:hover,.mail:hover span{text-decoration:underline;text-underline-offset:4px}
+:focus-visible{outline:2px solid #fff;outline-offset:3px}
+
+header{position:sticky;top:0;z-index:2;height:64px;padding:0 24px;background:#000000b3;backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border-bottom:1px solid #ffffff14}
+.bar{position:relative;height:100%;max-width:1168px;margin:auto;display:flex;align-items:center;justify-content:space-between;font-size:14px;font-weight:600;line-height:1.2;text-transform:uppercase}
+.bar img{display:block;width:79px;height:22px}
+.bar nav{position:absolute;left:50%;translate:-50%;display:flex;gap:32px;color:#fff}
+.bar nav a,.bar .ask{padding:12px 0}.bar .ask{padding-inline:8px}.bar nav .ask{display:none}
+#menu{display:none;width:44px;height:44px;margin-right:-8px;border:0;padding:0;background:none;color:#fff;cursor:pointer}
+
+main{flex:1;width:100%;max-width:1120px;margin:auto;padding:32px 24px 112px;display:grid;grid-template-columns:minmax(0,484fr) minmax(0,540fr);gap:48px;align-items:start}
+h1{font:500 56px/1 "Helvetica Neue","Inter Tight",Arial,sans-serif;letter-spacing:-.035em}
+.lead{margin-top:24px;font:400 20px/1.35 "Helvetica Neue","Inter Tight",Arial,sans-serif;color:var(--muted)}
+.contact{margin-top:24px;font:500 13px/1.3 "Helvetica Neue","Inter Tight",Arial,sans-serif}.contact h2{font:inherit;color:var(--muted)}
+.mail{display:flex;align-items:center;gap:14px;margin-top:24px;padding:18px 0;border-block:1px solid #e3e6eb}.mail svg{flex:none;color:var(--muted)}
+
+form{display:grid;gap:16px;padding:28px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+label{display:grid;gap:8px;color:var(--muted)}
+input,textarea{width:100%;height:48px;margin:0;padding:12px 14px;border:1px solid var(--line);border-radius:10px;background:var(--field);color:#fff;font:400 15px/1.2 "Helvetica Neue","Inter Tight",Arial,sans-serif;appearance:none}
+textarea{display:block;height:110px;resize:vertical}
+input[type=number]{-moz-appearance:textfield}input::-webkit-inner-spin-button{display:none}
+::placeholder{color:#ffffff80;opacity:1}
+input:focus,textarea:focus{outline:0;border-color:#fff}[aria-invalid=true]{border-color:#ff8f8f}
+form button{height:48px;text-transform:uppercase;border:0;border-radius:999px;background:#fff;color:#000;font:600 14px/1.3 "Helvetica Neue","Inter Tight",Arial,sans-serif;cursor:pointer}
+form button:hover{background:#e0e4fd}
+#note{line-height:1.45;color:var(--link)}#note:empty{display:none}#note a{text-decoration:underline;text-underline-offset:3px}
+
+footer{background:var(--card);border-top:1px solid var(--line);padding:48px 24px}
+.foot{max-width:1080px;margin:auto;display:flex;gap:56px}
+.brand{flex:1;display:flex;flex-direction:column;color:var(--muted)}.brand strong{font:400 20px/1.2 "Helvetica Neue","Inter Tight",Arial,sans-serif;letter-spacing:-.02em;color:#fff}.brand p{max-width:280px;margin-top:10px}.brand small{font-size:13px;margin-top:auto}
+.col{min-width:120px}.col h2{font:inherit;font-weight:500;margin-bottom:12px}.col a{display:block;padding:8px 0;color:var(--link)}
+
+@media(max-width:809px){
+ input,textarea{font-size:16px}
+ header{height:72px;padding:0 20px}#menu{display:grid;place-items:center}.bar>.ask{display:none}
+ .bar nav{display:none;left:0;right:0;top:80px;translate:none;flex-direction:column;gap:0;padding:8px 20px;background:var(--card);border:1px solid var(--line);border-radius:16px}
+ .bar nav.open{display:flex}.bar nav .ask{display:block;padding-inline:0;color:#fff}
+ main{grid-template-columns:minmax(0,1fr);gap:40px;padding:32px 20px 72px}h1{font-size:40px}form{padding:20px}
+ footer{padding:32px 24px}.foot{flex-wrap:wrap;gap:48px 24px}.col{flex:1}.brand{order:1;flex-basis:100%}.brand small{margin-top:24px}
+}
+</style>
+</head>
+<body>
+<header><div class="bar"><a href="index.html" aria-label="ARA home"><img src="assets/ara-logo.svg" width="79" height="22" alt=""></a>
+ <button id="menu" aria-label="Menu" aria-expanded="false" aria-controls="nav"><svg width="20" height="18" viewBox="0 0 20 18" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M1 2h18M1 9h18M1 16h18"/></svg></button>
+ <nav id="nav" aria-label="Main"><a href="index.html#product">Product</a><a href="index.html#try">Try it</a><a href="index.html#testimonials">Testimonials</a><a href="index.html#ask">FAQ</a><a class="ask" href="request-demo.html" aria-current="page">Request a demo</a></nav>
+ <a class="ask" href="request-demo.html" aria-current="page">Request a demo</a></div></header>
+<main>
+ <section><h1>See ARA on a real inspection.</h1>
+  <p class="lead">Tell us about your store and we’ll set up a time to show it on a real inspection. You can also email us.</p>
+  <div class="contact"><h2>Contact</h2><a class="mail" href="mailto:info@araglasses.com"><svg width="18" height="18" viewBox="0 0 18 18" fill="none" stroke="currentColor" stroke-width="1.3" stroke-linejoin="round" aria-hidden="true"><rect x="1.5" y="3.5" width="15" height="11" rx="1.5"/><path d="m2 5 7 5 7-5"/></svg><span>info@araglasses.com</span></a></div></section>
+ <form id="demo" novalidate>
+  <label>Your name<input name="name" placeholder="Full name" autocomplete="name" required data-miss="Enter your name."></label>
+  <label>Dealership<input name="dealership" placeholder="Store name and city" autocomplete="organization" required data-miss="Enter your dealership."></label>
+  <label>Work email<input name="email" type="email" placeholder="you@dealership.com" autocomplete="email" required data-miss="Enter your work email."></label>
+  <label>Phone (optional)<input name="phone" type="tel" placeholder="(555) 555-5555" autocomplete="tel"></label>
+  <label>How many technicians? (optional)<input name="technicians" type="number" min="1" step="1" inputmode="numeric" placeholder="e.g. 20"></label>
+  <label>Anything we should know? (optional)<textarea name="message" placeholder="Which dealer system you use, best times to visit"></textarea></label>
+  <button>Request a demo</button>
+  <p id="note" role="status"></p>
+ </form>
+</main>
+<footer><div class="foot"><div class="brand"><strong>ARA</strong><p>A hands-free second brain for every technician.</p><small>© 2026 ARA · Los Angeles</small></div>
+ <div class="col"><h2>Site</h2><a href="index.html#problem">Problem</a><a href="index.html#product">Product</a><a href="index.html#testimonials">Testimonials</a><a href="index.html#ask">FAQ</a></div>
+ <div class="col"><h2>Get started</h2><a href="request-demo.html">Request a demo</a><a href="mailto:info@araglasses.com">info@araglasses.com</a></div></div></footer>
+<script>
+const $=s=>document.querySelector(s),nav=$('#nav'),menu=$('#menu'),form=$('#demo'),note=$('#note');
+menu.onclick=()=>menu.setAttribute('aria-expanded',nav.classList.toggle('open'));
+addEventListener('keydown',e=>{if(e.key==='Escape'&&nav.classList.contains('open')){nav.classList.remove('open');menu.setAttribute('aria-expanded',false);menu.focus()}});
+form.addEventListener('input',e=>e.target.removeAttribute('aria-invalid'));
+/* There is no server yet, so the request is handed to the visitor's own email app. To collect requests directly, replace the mailto part with a fetch() to your form service. */
+form.onsubmit=e=>{e.preventDefault();
+ const f=form.elements;for(const n of['name','dealership','email'])f[n].value=f[n].value.trim();
+ const bad=[...f].find(x=>x.willValidate&&!x.checkValidity());
+ if(bad){bad.setAttribute('aria-invalid',true);bad.focus();note.textContent=bad.validity.valueMissing?bad.dataset.miss:bad.type==='email'?'Check the email address. It should look like you@dealership.com.':'Enter the number of technicians as a whole number, like 20.';return}
+ const rows=[['Name','name'],['Dealership','dealership'],['Work email','email'],['Phone','phone'],['Technicians','technicians'],['Notes','message']].filter(r=>f[r[1]].value).map(r=>`${r[0]}: ${f[r[1]].value}`);
+ const a=document.createElement('a');a.href=`mailto:info@araglasses.com?subject=${encodeURIComponent('Demo request: '+f.dealership.value)}&body=${encodeURIComponent(rows.join('\r\n'))}`;a.textContent='Open the email again';
+ note.replaceChildren('Your request isn’t sent yet. Press send in the email that opens. If nothing opened, write to info@araglasses.com. ',a);a.click()};
+</script>
+</body>
+</html>
